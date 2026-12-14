@@ -480,7 +480,7 @@ DATA_FILES = []
 PACKAGES = ["numpy", "pandas", "matplotlib"]
 MICROPIP = []
 SCRIPTS = ["s2_data.js", "s2_flows.js", "s2_explorer.js"]
-GA = None
+GA = ("GA_Session2_Transformers.png", "Graphical abstract, Session 2: attention by hand, why divide by the square root of d_k, the block, and the three model families on real outputs. Click for the full-size PNG.")
 FILES_TABLE = [
     ("s2_agri_sentences.csv", "Six short agricultural sentences typed for this course (English, Kannada, Hindi) used in notebook "
                               "section 8 to compare the tokenizers of DistilBERT and NLLB-200. Columns: id, language, sentence."),

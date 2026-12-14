@@ -471,7 +471,7 @@ DATA_FILES = ["farmer_queries.csv", "farmer_queries_split.csv", "agri_abstracts.
 PACKAGES = ["numpy", "pandas", "scipy", "matplotlib", "scikit-learn", "nltk"]
 MICROPIP = []
 SCRIPTS = ["s1_data.js", "s1_flows.js", "s1_explorer.js"]
-GA = None
+GA = ("GA_Session1_Text_Mining.png", "Graphical abstract, Session 1: cleaning, counting, TF-IDF search, the leakage lesson, confidence routing and topics. Click for the full-size PNG.")
 FILES_TABLE = [
     ("farmer_queries.csv", "704 <b>synthetic</b> farmer messages (teaching data written from phrasing templates inspired by Kisan Call Centre query "
                            "categories; no real messages): query, label (7 desks: disease, fertilizer, irrigation, market, pest, scheme, weather), "

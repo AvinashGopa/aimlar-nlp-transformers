@@ -18,7 +18,7 @@ from sitebuild import DOCS, flow_block, ga_figure, page_shell  # noqa: E402
 
 META = {"key": "story", "page": "story.html", "title": "From a farmer's question to a Transformer",
         "short": "The story of how machines learned to read"}
-GA = None          # the lead adds the graphical abstract later: ("story_ga.png", "caption")
+GA = ("GA_Story_Journey_of_a_Sentence.png", "Graphical abstract: the journey of one farmer's sentence through a Transformer, with the real numbers and the honest failures. Click for the full-size PNG.")
 
 K = {}
 e = html.escape

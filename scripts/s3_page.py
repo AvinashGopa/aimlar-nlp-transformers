@@ -325,7 +325,7 @@ DATA_FILES = ["farmer_queries.csv", "farmer_queries_split.csv", "agri_abstracts.
 PACKAGES = ["numpy", "pandas", "scipy", "matplotlib", "scikit-learn"]
 MICROPIP = []
 SCRIPTS = ["s3_data.js", "s3_flows.js", "s3_explorer.js"]
-GA = None
+GA = ("GA_Case_Studies.png", "Graphical abstract, case studies: helpline triage, literature mining and retrieval-augmented answers. Click for the full-size PNG.")
 FILES_TABLE = [
     ("farmer_queries.csv", "704 <b>synthetic</b> farmer messages written for teaching (inspired by Kisan Call Centre query categories; no real records): "
                            "query, label (7 desks), template_id. About 15 % Kannada-English code-mixed in Latin script."),
