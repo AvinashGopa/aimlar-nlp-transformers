@@ -1,0 +1,182 @@
+[
+ {
+  "q": "In a bag-of-words document–term matrix, what does one <b>row</b> stand for?",
+  "options": [
+   "One word of the vocabulary",
+   "One document, as counts of each vocabulary word",
+   "One sentence, with the words kept in order",
+   "One topic found by the model"
+  ],
+  "answer": 1,
+  "explain": "Rows are documents and columns are vocabulary terms; word order is thrown away, which is why it is called a bag.",
+  "level": "concept"
+ },
+ {
+  "q": "Removing stop words turns “variety is <b>not</b> resistant to blast” into “variety resistant blast”. What has gone wrong?",
+  "options": [
+   "Nothing; stop words never carry meaning",
+   "The stemmer cut “resistant” too short",
+   "The tokeniser split “blast” into two parts",
+   "The negation “not” was on the stop list, so the meaning flipped"
+  ],
+  "answer": 3,
+  "explain": "Standard stop lists include not, no and nor. Keep negations, or use bigrams such as “not resistant”, for text where they matter.",
+  "level": "concept"
+ },
+ {
+  "q": "A word appears in every document of a collection. What is its inverse document frequency in the plain form idf = log(N / df)?",
+  "options": [
+   "0, so it adds nothing to the TF-IDF weight",
+   "1",
+   "log N",
+   "It cannot be computed"
+  ],
+  "answer": 0,
+  "explain": "log(N/N) = log 1 = 0. scikit-learn adds 1 to every idf so that such words keep a small weight instead of zero.",
+  "level": "concept"
+ },
+ {
+  "q": "What does a stemmer such as Porter's do with “irrigated”, “irrigating” and “irrigation”?",
+  "options": [
+   "Translates them into Kannada",
+   "Replaces them with a synonym from a dictionary",
+   "Cuts suffixes by rules so they share one stem such as “irrig”",
+   "Removes them because they are stop words"
+  ],
+  "answer": 2,
+  "explain": "A stemmer chops endings by rule; the stem need not be a real word. A lemmatiser instead looks up the dictionary form.",
+  "level": "concept"
+ },
+ {
+  "q": "Why is cosine similarity, not the raw count of shared words, used to compare a short query with long abstracts?",
+  "options": [
+   "Cosine ignores document length, so long abstracts are not favoured just for having more words",
+   "Cosine works only on Kannada text",
+   "Cosine counts how many stop words the two texts share",
+   "Cosine needs no vocabulary"
+  ],
+  "answer": 0,
+  "explain": "Cosine compares the direction of the two vectors after dividing by their lengths.",
+  "level": "concept"
+ },
+ {
+  "q": "Zipf's law says that in a large text collection…",
+  "options": [
+   "every word appears about equally often",
+   "a few words are very frequent and most words are rare",
+   "longer words are always more frequent",
+   "the vocabulary stops growing after 1,000 documents"
+  ],
+  "answer": 1,
+  "explain": "Frequency falls roughly as 1/rank. A long tail of words seen once (hapax) is normal, which makes the matrix very sparse.",
+  "level": "concept"
+ },
+ {
+  "q": "A message classifier scores macro-F1 near 1.0 on a random train/test split but much lower when whole phrasing templates are held out. What is the most likely reason?",
+  "options": [
+   "The model is under-fitted",
+   "The test set is too large",
+   "TF-IDF cannot handle more than two classes",
+   "Near-duplicate phrasings leaked from training into the random test set"
+  ],
+  "answer": 3,
+  "explain": "With a random split the test messages are paraphrases the model has already seen. Holding out whole templates measures reading of new phrasing.",
+  "level": "concept"
+ },
+ {
+  "q": "Why do adjacent n-grams (bigrams such as “soil health”) help a bag-of-words model?",
+  "options": [
+   "They keep a little word order, so phrases and negations survive",
+   "They make the vocabulary smaller",
+   "They remove the need for a test set",
+   "They translate code-mixed text"
+  ],
+  "answer": 0,
+  "explain": "Bigrams like “not resistant” keep local order. The cost is a much larger and sparser vocabulary.",
+  "level": "concept"
+ },
+ {
+  "q": "Non-negative matrix factorisation (NMF) of a TF-IDF matrix gives each topic as…",
+  "options": [
+   "a single document chosen at random",
+   "a label typed in by an expert",
+   "a set of non-negative word weights; the top words describe the topic",
+   "a sentence written by a language model"
+  ],
+  "answer": 2,
+  "explain": "NMF writes the matrix as documents × topics times topics × words. Naming the topic from its top words is still the analyst's job.",
+  "level": "concept"
+ },
+ {
+  "q": "A classifier is told to answer only when its top probability is at least τ and to pass the rest to an expert. Raising τ usually…",
+  "options": [
+   "raises both coverage and accuracy",
+   "lowers coverage (fewer messages answered) but raises accuracy on those answered",
+   "has no effect on coverage",
+   "lowers accuracy on the answered messages"
+  ],
+  "answer": 1,
+  "explain": "This is the coverage–accuracy trade-off: the uncertain messages go to a person, so the answered ones are more often right.",
+  "level": "concept"
+ },
+ {
+  "q": "In the notebook's cleaning ladder on the 704 farmer messages, the vocabulary goes from 447 words (split on spaces) to 284 words after lower-casing and removing punctuation, numbers and stop words, then stemming. About how large is the drop?",
+  "options": [
+   "About 12 %",
+   "About 36 %",
+   "About 72 %",
+   "About 90 %"
+  ],
+  "answer": 1,
+  "explain": "(1 − 284/447) ≈ 36 %. Each step merges word forms that the computer saw as different.",
+  "level": "practical"
+ },
+ {
+  "q": "With the same TF-IDF + logistic-regression classifier, macro-F1 was 0.97 on a random split. What was it when whole phrasing templates were held out?",
+  "options": [
+   "0.97",
+   "0.99",
+   "0.43",
+   "0.05"
+  ],
+  "answer": 2,
+  "explain": "It fell to 0.43; the median similarity to the nearest training message fell from 0.76 to 0.34, showing the random test set was mostly paraphrases.",
+  "level": "practical"
+ },
+ {
+  "q": "In the tiny four-document example, “blast” appears in 2 documents and “variety” in 1. scikit-learn gives idf(blast) = 1.5108. Which value is idf(variety)?",
+  "options": [
+   "0.7554",
+   "1.0000",
+   "1.5108",
+   "1.9163"
+  ],
+  "answer": 3,
+  "explain": "idf = ln((1 + 4)/(1 + df)) + 1, so ln(5/2) + 1 = 1.9163. Rarer words get larger idf.",
+  "level": "practical"
+ },
+ {
+  "q": "With the confidence threshold τ = 0.4 on the held-out-template test set, what share of messages did the model answer, and how accurate was it on those?",
+  "options": [
+   "32.4 % answered, 61.0 % correct",
+   "97.8 % answered, 99.4 % correct",
+   "100 % answered, 44.0 % correct",
+   "32.4 % answered, 99.4 % correct"
+  ],
+  "answer": 0,
+  "explain": "Answering everything gives 44.0 % accuracy; at τ = 0.4 it answers only 32.4 % but gets 61.0 % of those right. The rest go to an expert.",
+  "level": "practical"
+ },
+ {
+  "q": "How many of the 960 abstracts mention “ragi”, compared with “finger millet”?",
+  "options": [
+   "ragi 78, finger millet 15",
+   "ragi 15, finger millet 15",
+   "ragi 0, finger millet 78",
+   "ragi 15, finger millet 78"
+  ],
+  "answer": 3,
+  "explain": "Only 15 say ragi against 78 for finger millet, so a keyword search for one name misses most papers on the same crop.",
+  "level": "practical"
+ }
+]

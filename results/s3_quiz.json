@@ -1,0 +1,122 @@
+[
+ {
+  "q": "A helpline classifier scores very high on a random split of its messages but much lower on messages written with phrasing it has never seen. What is the most likely reason?",
+  "options": [
+   "The model is too small",
+   "The test set is too large",
+   "Macro-F1 is the wrong metric",
+   "Near-duplicate phrasings ended up in both the training and the test set (leakage)"
+  ],
+  "answer": 3,
+  "explain": "A random split puts different wordings of the same template on both sides, so the model is tested on near-copies. Holding out whole templates gives the honest score.",
+  "level": "concept"
+ },
+ {
+  "q": "In Case 1, the same TF-IDF model scored macro-F1 0.97 on a random split. What did it score on the template-held-out split?",
+  "options": [
+   "0.43",
+   "0.97",
+   "0.14",
+   "1.00"
+  ],
+  "answer": 0,
+  "explain": "0.43 on unseen phrasing: 97 % of the random test messages shared a template with training.",
+  "level": "practical"
+ },
+ {
+  "q": "Why do the case studies report macro-F1 rather than accuracy alone?",
+  "options": [
+   "Macro-F1 is always higher",
+   "Accuracy cannot be computed for 7 classes",
+   "Macro-F1 gives every class equal weight, so a neglected desk pulls the score down",
+   "Macro-F1 does not need a test set"
+  ],
+  "answer": 2,
+  "explain": "Macro-F1 averages the F1 of each class. A desk the model ignores (TF-IDF's F1 on the scheme desk was very low) is visible in macro-F1 but can hide in accuracy.",
+  "level": "concept"
+ },
+ {
+  "q": "Which system was best for helpline triage on unseen phrasing in Case 1?",
+  "options": [
+   "Fine-tuned DistilBERT",
+   "bge sentence embeddings + logistic regression",
+   "TF-IDF + logistic regression",
+   "Zero-shot NLI"
+  ],
+  "answer": 1,
+  "explain": "bge + logistic regression reached macro-F1 0.73; fine-tuning DistilBERT on only 522 repetitive messages reached 0.49.",
+  "level": "practical"
+ },
+ {
+  "q": "A confidence threshold τ is raised from 0.2 to 0.6. What usually happens?",
+  "options": [
+   "More messages are routed automatically, with higher accuracy",
+   "Nothing changes",
+   "Fewer messages are routed automatically, and those routed are more often correct",
+   "All messages go to a person"
+  ],
+  "answer": 2,
+  "explain": "Coverage falls and the accuracy of the routed messages rises; the rest are read by a person. The threshold should be chosen on training data, not on the test set.",
+  "level": "concept"
+ },
+ {
+  "q": "Where should the threshold τ be chosen?",
+  "options": [
+   "On out-of-fold predictions for the training data, then checked once on the test set",
+   "On the test set, to get the best test score",
+   "At 0.5, always",
+   "By the model itself"
+  ],
+  "answer": 0,
+  "explain": "Choosing τ on the test set is leakage. Case 1 used cross-validation over templates on the training messages.",
+  "level": "concept"
+ },
+ {
+  "q": "A researcher searches 960 abstracts for 'ragi for diabetic patients'. Why can meaning-based (embedding) search find relevant papers that keyword search misses?",
+  "options": [
+   "It reads the full papers",
+   "It only returns recent papers",
+   "It ignores the abstracts' titles",
+   "It matches meaning, so papers saying 'finger millet' and 'diabetes' rank high without the query's exact words"
+  ],
+  "answer": 3,
+  "explain": "In Case 2, 5 of the top 10 meaning hits contained none of the query words; the two top-10 lists shared only 1 paper(s).",
+  "level": "concept"
+ },
+ {
+  "q": "In Case 2, what does the topic column of the abstracts file mean?",
+  "options": [
+   "An expert's label of the paper's subject",
+   "The search query that found the paper",
+   "The journal's subject category",
+   "A cluster found by k-means"
+  ],
+  "answer": 1,
+  "explain": "The topic is the search query, not an expert label; queries overlap, so a millet pest paper may sit under 'millets'.",
+  "level": "concept"
+ },
+ {
+  "q": "In a RAG system, what is the purpose of refusing when the best retrieval score is below a threshold?",
+  "options": [
+   "To avoid answering from unrelated sources when the collection has nothing relevant",
+   "To save electricity",
+   "To make answers shorter",
+   "To translate the answer"
+  ],
+  "answer": 0,
+  "explain": "The market-price question in Case 3 scored only 0.55 (< 0.60) and was refused; with the rule switched off, the model answered from unrelated pest-management papers.",
+  "level": "practical"
+ },
+ {
+  "q": "Which statement about retrieval-augmented generation is correct?",
+  "options": [
+   "RAG removes hallucination completely",
+   "RAG makes citations unnecessary",
+   "RAG reduces hallucination when the sources contain the answer, but answers still need checking",
+   "RAG works only with very large models"
+  ],
+  "answer": 2,
+  "explain": "The generator is only as reliable as the retrieved context; even with sources, the small model in Case 3 cited sources that did not exist and summarised off-topic papers.",
+  "level": "concept"
+ }
+]

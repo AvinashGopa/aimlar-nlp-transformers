@@ -1,0 +1,984 @@
+{
+ "sentence": "My ragi leaves show brown spots after rain. What should I spray?",
+ "sentence_lower": "my ragi leaves show brown spots after rain. what should i spray?",
+ "n_words": 12,
+ "db_vocab": 30522,
+ "db_tokens": [
+  "[CLS]",
+  "my",
+  "rag",
+  "##i",
+  "leaves",
+  "show",
+  "brown",
+  "spots",
+  "after",
+  "rain",
+  ".",
+  "what",
+  "should",
+  "i",
+  "spray",
+  "?",
+  "[SEP]"
+ ],
+ "db_ids": [
+  101,
+  2026,
+  17768,
+  2072,
+  3727,
+  2265,
+  2829,
+  7516,
+  2044,
+  4542,
+  1012,
+  2054,
+  2323,
+  1045,
+  12509,
+  1029,
+  102
+ ],
+ "db_n_tokens": 17,
+ "ragi_pieces": [
+  "rag",
+  "##i"
+ ],
+ "word_pieces": {
+  "ragi": [
+   "rag",
+   "##i"
+  ],
+  "millet": [
+   "mill",
+   "##et"
+  ],
+  "finger": [
+   "finger"
+  ],
+  "rice": [
+   "rice"
+  ],
+  "wheat": [
+   "wheat"
+  ],
+  "maize": [
+   "maize"
+  ],
+  "paddy": [
+   "paddy"
+  ],
+  "sorghum": [
+   "so",
+   "##rgh",
+   "##um"
+  ],
+  "fungicide": [
+   "fungi",
+   "##cide"
+  ],
+  "pesticide": [
+   "pest",
+   "##icide"
+  ],
+  "fertilizer": [
+   "fe",
+   "##rti",
+   "##lizer"
+  ],
+  "mancozeb": [
+   "man",
+   "##co",
+   "##ze",
+   "##b"
+  ],
+  "tractor": [
+   "tractor"
+  ],
+  "spray": [
+   "spray"
+  ],
+  "blast": [
+   "blast"
+  ],
+  "plant": [
+   "plant"
+  ],
+  "leaf": [
+   "leaf"
+  ],
+  "drought": [
+   "drought"
+  ]
+ },
+ "kan_sentence": "ಮಳೆಯ ನಂತರ ರಾಗಿ ಎಲೆಗಳ ಮೇಲೆ ಕಂದು ಚುಕ್ಕೆಗಳು",
+ "kan_gloss": "after rain, brown spots on ragi leaves",
+ "kan_db_tokens": [
+  "[UNK]",
+  "[UNK]",
+  "[UNK]",
+  "[UNK]",
+  "[UNK]",
+  "[UNK]",
+  "[UNK]"
+ ],
+ "kan_db_ids": [
+  100,
+  100,
+  100,
+  100,
+  100,
+  100,
+  100
+ ],
+ "kan_db_n_unk": 7,
+ "kan_n_words": 7,
+ "db_kn_vocab": [
+  "##ನ",
+  "##ರ",
+  "##ಾ",
+  "ನ",
+  "ರ",
+  "ಾ"
+ ],
+ "kan_db_normalized": "ಮಳಯ ನಂತರ ರಾಗ ಎಲಗಳ ಮೕಲ ಕಂದು ಚುಕಕಗಳು",
+ "nllb_vocab": 256204,
+ "kan_nllb_tokens": [
+  "▁ಮ",
+  "ಳೆಯ",
+  "▁ನಂತರ",
+  "▁ರ",
+  "ಾಗಿ",
+  "▁ಎ",
+  "ಲೆ",
+  "ಗಳ",
+  "▁ಮೇಲೆ",
+  "▁ಕ",
+  "ಂದು",
+  "▁ಚ",
+  "ು",
+  "ಕ್ಕೆ",
+  "ಗಳು"
+ ],
+ "kan_nllb_ids": [
+  1121,
+  34430,
+  28892,
+  5896,
+  3946,
+  3238,
+  12703,
+  1875,
+  28213,
+  1568,
+  4031,
+  10307,
+  248307,
+  11596,
+  5918
+ ],
+ "kan_nllb_n": 15,
+ "en_nllb_tokens": [
+  "▁My",
+  "▁ragi",
+  "▁leaves",
+  "▁show",
+  "▁bro",
+  "wn",
+  "▁sp",
+  "ots",
+  "▁after",
+  "▁rain",
+  ".",
+  "▁What",
+  "▁should",
+  "▁I",
+  "▁spr",
+  "ay",
+  "?"
+ ],
+ "en_nllb_n": 17,
+ "d_model": 768,
+ "n_layers": 6,
+ "n_heads": 12,
+ "d_ff": 3072,
+ "d_head": 64,
+ "max_pos": 512,
+ "E_shape": [
+  30522,
+  768
+ ],
+ "P_shape": [
+  512,
+  768
+ ],
+ "strip_min": -0.138,
+ "strip_max": 0.083,
+ "cos_pairs": {
+  "rice-wheat": 0.543,
+  "rice-paddy": 0.59,
+  "rice-maize": 0.58,
+  "rice-tractor": 0.461,
+  "tractor-truck": 0.626,
+  "rain-drought": 0.529,
+  "spray-fungus": 0.574,
+  "rice-car": 0.233,
+  "leaf-cow": 0.402,
+  "truck-car": 0.558
+ },
+ "static_neighbours": {
+  "rice": [
+   [
+    "barley",
+    0.598
+   ],
+   [
+    "paddy",
+    0.59
+   ],
+   [
+    "maize",
+    0.58
+   ],
+   [
+    "banana",
+    0.578
+   ],
+   [
+    "sugarcane",
+    0.574
+   ],
+   [
+    "noodles",
+    0.572
+   ],
+   [
+    "1762",
+    0.568
+   ],
+   [
+    "bamboo",
+    0.565
+   ]
+  ],
+  "spray": [
+   [
+    "sprayed",
+    0.795
+   ],
+   [
+    "spraying",
+    0.775
+   ],
+   [
+    "droplets",
+    0.685
+   ],
+   [
+    "splashed",
+    0.68
+   ],
+   [
+    "showers",
+    0.678
+   ],
+   [
+    "drip",
+    0.677
+   ],
+   [
+    "1664",
+    0.674
+   ],
+   [
+    "foam",
+    0.673
+   ]
+  ],
+  "blast": [
+   [
+    "blasts",
+    0.772
+   ],
+   [
+    "blasted",
+    0.68
+   ],
+   [
+    "blasting",
+    0.67
+   ],
+   [
+    "explosion",
+    0.664
+   ],
+   [
+    "explosions",
+    0.655
+   ],
+   [
+    "onslaught",
+    0.642
+   ],
+   [
+    "41st",
+    0.636
+   ],
+   [
+    "1774",
+    0.627
+   ]
+  ],
+  "rain": [
+   [
+    "rains",
+    0.675
+   ],
+   [
+    "raining",
+    0.653
+   ],
+   [
+    "rained",
+    0.637
+   ],
+   [
+    "rainfall",
+    0.623
+   ],
+   [
+    "precipitation",
+    0.598
+   ],
+   [
+    "showers",
+    0.596
+   ],
+   [
+    "snowfall",
+    0.577
+   ],
+   [
+    "rainy",
+    0.577
+   ]
+  ],
+  "leaf": [
+   [
+    "leaves",
+    0.661
+   ],
+   [
+    "foliage",
+    0.605
+   ],
+   [
+    "208",
+    0.581
+   ],
+   [
+    "137",
+    0.58
+   ],
+   [
+    "224",
+    0.579
+   ],
+   [
+    "139",
+    0.575
+   ],
+   [
+    "35th",
+    0.572
+   ],
+   [
+    "333",
+    0.571
+   ]
+  ]
+ },
+ "att_shape": [
+  6,
+  12,
+  17,
+  17
+ ],
+ "att_rowsum_maxdev": 2.384185791015625e-07,
+ "head_kinds": {
+  "spread out": 36,
+  "previous word": 3,
+  "next word": 3,
+  "itself": 1,
+  "[SEP]": 22,
+  "punctuation": 7
+ },
+ "n_heads_total": 72,
+ "n_heads_sep": 22,
+ "n_heads_prev": 3,
+ "n_heads_next": 3,
+ "n_heads_spread": 36,
+ "head_best_prev": {
+  "layer": 4,
+  "head": 5,
+  "sep": 0.366,
+  "cls": 0.026,
+  "prev": 0.542,
+  "next": 0.047,
+  "self": 0.072,
+  "punct": 0.019,
+  "entropy": 0.636,
+  "kind": "previous word"
+ },
+ "head_best_sep": {
+  "layer": 4,
+  "head": 8,
+  "sep": 0.881,
+  "cls": 0.011,
+  "prev": 0.047,
+  "next": 0.068,
+  "self": 0.075,
+  "punct": 0.017,
+  "entropy": 0.513,
+  "kind": "[SEP]"
+ },
+ "head_best_next": {
+  "layer": 2,
+  "head": 10,
+  "sep": 0.082,
+  "cls": 0.089,
+  "prev": 0.0,
+  "next": 0.939,
+  "self": 0.036,
+  "punct": 0.119,
+  "entropy": 0.081,
+  "kind": "next word"
+ },
+ "spray_last_layer_top": [
+  [
+   ".",
+   0.429
+  ],
+  [
+   "spray",
+   0.145
+  ],
+  [
+   "[SEP]",
+   0.092
+  ],
+  [
+   "i",
+   0.05
+  ]
+ ],
+ "spray_content_head": {
+  "layer": 6,
+  "head": 9,
+  "weight": 0.667,
+  "to": "spray"
+ },
+ "wordlink_spray": {
+  "layer": 4,
+  "head": 5,
+  "weight": 0.925,
+  "to": "should"
+ },
+ "wordlink_spots": {
+  "layer": 2,
+  "head": 1,
+  "weight": 1.0,
+  "to": "after"
+ },
+ "wordlink_i": {
+  "layer": 2,
+  "head": 10,
+  "weight": 1.0,
+  "to": "leaves"
+ },
+ "toy": {
+  "S_rain_paddy": 3.0,
+  "Ss_rain_paddy": 1.732,
+  "A_row0": [
+   0.129,
+   0.23,
+   0.41,
+   0.23
+  ],
+  "Z_row0": [
+   0.899,
+   0.871,
+   1.23
+  ],
+  "sqrt3": 1.732,
+  "rowsums": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "params_layer": 7087872,
+ "params_layer_attn": 2362368,
+ "params_layer_ffn": 4722432,
+ "params_layer_ln": 3072,
+ "params_12d2": 7077888,
+ "params_4d2": 2359296,
+ "params_8d2": 4718592,
+ "params_layer_vs_12d2_pct": 0.14,
+ "params_embeddings": 23835648,
+ "params_word_emb": 23440896,
+ "params_pos_emb": 393216,
+ "params_all_layers": 42527232,
+ "params_total": 66362880,
+ "params_word_emb_pct": 35.3,
+ "ctx": {
+  "blast": {
+   "word": "blast",
+   "base": "rice blast disease spread quickly in the field after the rain.",
+   "same": "neck blast was seen on the paddy panicles this season.",
+   "other": "the blast from the explosion broke all the windows.",
+   "same_cos": [
+    1.0,
+    0.893,
+    0.86,
+    0.846,
+    0.853,
+    0.875,
+    0.752
+   ],
+   "other_cos": [
+    1.0,
+    0.836,
+    0.743,
+    0.763,
+    0.777,
+    0.816,
+    0.665
+   ]
+  },
+  "plant": {
+   "word": "plant",
+   "base": "each ragi plant produced five tillers in the dry season.",
+   "same": "the tomato plant wilted because the soil was too dry.",
+   "other": "the sugar processing plant employs many workers in the town.",
+   "same_cos": [
+    0.972,
+    0.907,
+    0.886,
+    0.884,
+    0.898,
+    0.899,
+    0.8
+   ],
+   "other_cos": [
+    1.0,
+    0.844,
+    0.851,
+    0.818,
+    0.844,
+    0.842,
+    0.761
+   ]
+  }
+ },
+ "params_mlm_total": 66985530,
+ "fillmask": [
+  {
+   "text": "my ragi leaves show brown [MASK] after rain.",
+   "top": [
+    [
+     "colour",
+     0.1313
+    ],
+    [
+     "color",
+     0.09
+    ],
+    [
+     "stains",
+     0.0749
+    ],
+    [
+     "coloration",
+     0.0539
+    ],
+    [
+     "hue",
+     0.0365
+    ]
+   ]
+  },
+  {
+   "text": "rice [MASK] is a fungal disease spread by wind and rain.",
+   "top": [
+    [
+     "rot",
+     0.3009
+    ],
+    [
+     "rust",
+     0.2245
+    ],
+    [
+     "fever",
+     0.1341
+    ],
+    [
+     "plague",
+     0.062
+    ],
+    [
+     "disease",
+     0.0548
+    ]
+   ]
+  },
+  {
+   "text": "the farmer sprayed a [MASK] to control the leaf spot.",
+   "top": [
+    [
+     "spray",
+     0.159
+    ],
+    [
+     "mosquito",
+     0.0424
+    ],
+    [
+     "stick",
+     0.0349
+    ],
+    [
+     "chemical",
+     0.0247
+    ],
+    [
+     "brush",
+     0.0211
+    ]
+   ]
+  }
+ ],
+ "mlm_p_spots": 0.0316,
+ "mlm_loss_spots": 3.456,
+ "mlm_rank_spots": 7,
+ "bge_dim": 768,
+ "n_abstracts": 960,
+ "bge_top": [
+  {
+   "title": "Optimizing yield and water productivity in summer mung bean (Vigna radiata L.) through crop residue management and irrigation strategies",
+   "year": 2024,
+   "doi": "https://doi.org/10.1186/s12870-024-05640-1",
+   "journal": "BMC Plant Biology",
+   "topic": "irrigation",
+   "cos": 0.546
+  },
+  {
+   "title": "Phytoliths as indicators of plant water availability: The case of millets cultivation in the Indus Valley civilization",
+   "year": 2022,
+   "doi": "https://doi.org/10.1016/j.revpalbo.2022.104783",
+   "journal": "Review of Palaeobotany and Palynology",
+   "topic": "millets",
+   "cos": 0.534
+  },
+  {
+   "title": "A study on growth and instability in the area, production and productivity of bajra, jowar, ragi and small millets in India",
+   "year": 2026,
+   "doi": "https://doi.org/10.14719/pst.14611",
+   "journal": "Plant Science Today",
+   "topic": "millets",
+   "cos": 0.529
+  },
+  {
+   "title": "Integrated Pest Management of Okra (Abelmoschus esculentus L.)",
+   "year": 2020,
+   "doi": "https://doi.org/10.20546/ijcmas.2020.901.191",
+   "journal": "International Journal of Current Microbiology and Applied Sciences",
+   "topic": "pest management",
+   "cos": 0.527
+  },
+  {
+   "title": "Application of Bioameliorant and Biofertilizers to Increase the Soil Health and Rice Productivity",
+   "year": 2016,
+   "doi": "https://doi.org/10.4308/hjb.23.4.181",
+   "journal": "HAYATI Journal of Biosciences",
+   "topic": "soil health",
+   "cos": 0.523
+  }
+ ],
+ "bge_median_cos": 0.436,
+ "bge_query2": "fungal leaf spot and blast disease management in finger millet",
+ "bge_top2": [
+  {
+   "title": "Management of Economically Important Insect Pests of Millet",
+   "year": 2019,
+   "doi": "https://doi.org/10.1093/jipm/pmz026",
+   "journal": "Journal of Integrated Pest Management",
+   "topic": "millets",
+   "cos": 0.681
+  },
+  {
+   "title": "Weed management in millets",
+   "year": 2018,
+   "doi": null,
+   "journal": "Indian Farming",
+   "topic": "millets",
+   "cos": 0.675
+  },
+  {
+   "title": "Sustainable Cultivation of Millets",
+   "year": 2024,
+   "doi": "https://doi.org/10.47191/ijmra/v7-i05-20",
+   "journal": "INTERNATIONAL JOURNAL OF MULTIDISCIPLINARY RESEARCH AND ANALYSIS",
+   "topic": "millets",
+   "cos": 0.663
+  },
+  {
+   "title": "A meta‐analysis of the effects of Striga control methods on maize, sorghum, and major millets production in sub‐Saharan Africa",
+   "year": 2023,
+   "doi": "https://doi.org/10.1002/csc2.20889",
+   "journal": "Crop Science",
+   "topic": "millets",
+   "cos": 0.657
+  },
+  {
+   "title": "Ozone dose-response relationships for tropical crops reveal potential threat to legume and wheat production, but not to millets",
+   "year": 2020,
+   "doi": "https://doi.org/10.1016/j.sciaf.2020.e00482",
+   "journal": "Scientific African",
+   "topic": "millets",
+   "cos": 0.657
+  }
+ ],
+ "n_abs_blast": 4,
+ "n_abs_finger_millet": 78,
+ "n_abs_leaf_spot": 4,
+ "n_abs_ragi": 15,
+ "similar_queries": [
+  {
+   "query": "brown spots on ragi leaves after rain, what should I spray?",
+   "label": "disease",
+   "cos": 0.988
+  },
+  {
+   "query": "namaskara, ragi leaves showing powdery mildew after rain, what should I spray? pls reply",
+   "label": "disease",
+   "cos": 0.864
+  },
+  {
+   "query": "urgent: potato leaves showing brown spots after rain, what should I spray? thanks",
+   "label": "disease",
+   "cos": 0.832
+  },
+  {
+   "query": "redgram leaves showing leaf spot after rain, what should I spray? (2 acre)",
+   "label": "disease",
+   "cos": 0.815
+  },
+  {
+   "query": "cotton leaves showing yellow mosaic after rain, what should i spray? sir",
+   "label": "disease",
+   "cos": 0.792
+  }
+ ],
+ "n_queries": 704,
+ "zeroshot": [
+  [
+   "weather",
+   0.351
+  ],
+  [
+   "irrigation",
+   0.158
+  ],
+  [
+   "fertilizer",
+   0.157
+  ],
+  [
+   "scheme",
+   0.139
+  ],
+  [
+   "disease",
+   0.085
+  ],
+  [
+   "pest",
+   0.071
+  ],
+  [
+   "market",
+   0.039
+  ]
+ ],
+ "gpt_vocab": 50257,
+ "gpt_params": 81912576,
+ "gpt_prompt": "To control leaf spot in finger millet, farmers should",
+ "gpt_prompt_tokens": [
+  "To",
+  "Ġcontrol",
+  "Ġleaf",
+  "Ġspot",
+  "Ġin",
+  "Ġfinger",
+  "Ġmil",
+  "let",
+  ",",
+  "Ġfarmers",
+  "Ġshould"
+ ],
+ "gpt_top15": [
+  [
+   " use",
+   -73.24,
+   0.0868
+  ],
+  [
+   " be",
+   -73.34,
+   0.079
+  ],
+  [
+   " not",
+   -73.86,
+   0.0469
+  ],
+  [
+   " also",
+   -74.19,
+   0.0337
+  ],
+  [
+   " have",
+   -74.4,
+   0.0273
+  ],
+  [
+   " always",
+   -74.42,
+   0.0268
+  ],
+  [
+   " avoid",
+   -74.55,
+   0.0236
+  ],
+  [
+   " carefully",
+   -74.82,
+   0.018
+  ],
+  [
+   " take",
+   -75.01,
+   0.0149
+  ],
+  [
+   " make",
+   -75.04,
+   0.0144
+  ],
+  [
+   " keep",
+   -75.08,
+   0.0139
+  ],
+  [
+   " remove",
+   -75.1,
+   0.0135
+  ],
+  [
+   " consider",
+   -75.2,
+   0.0123
+  ],
+  [
+   " ensure",
+   -75.37,
+   0.0104
+  ],
+  [
+   " do",
+   -75.5,
+   0.0091
+  ]
+ ],
+ "gpt_top1_p": 0.0868,
+ "gpt_top15_mass": 0.431,
+ "gpt_nucleus90": 447,
+ "gpt_spray_ids": [
+  11662
+ ],
+ "gpt_p_spray": 0.0013,
+ "gpt_loss_spray": 6.626,
+ "gpt_rank_spray": 118,
+ "gpt_greedy": " use the same method to control leaf spot in finger millet.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+ "ppl_sentence": 735.7,
+ "ppl_shuffled": 19510.1,
+ "shuffled_sentence": "My rain. after should spray? show spots leaves brown I ragi What",
+ "qwen_answer": "Ragi leaves that turn brown after rain can be caused by several factors such as overwatering, nutrient deficiencies, or pests like aphids. Here’s how you might address the issue:\n\n1. **Overwatering**: If your plants have been watered too much, they may absorb more water than their roots can handle, leading to root rot and brown spots.\n\n2. **Nutrient Deficiencies**: Lack of essential nutrients in the soil can cause yellowing and browning of leaves. Ensure your plant is receiving adequate fertilization.\n\n3.",
+ "qwen_params": 494032768,
+ "nllb_kannada": "ಮಳೆಗಾಲದ ನಂತರ ನನ್ನ ರಿಗಿ ಎಲೆಗಳು ಕಂದು ಬಣ್ಣದ ಕಲೆಗಳನ್ನು ತೋರಿಸುತ್ತವೆ. ನಾನು ಏನು ಸಿಂಪಡಿಸಬೇಕು?",
+ "nllb_kannada_n_tokens": 29,
+ "nllb_params": 615073792,
+ "n_tokens_abstracts": 219501,
+ "n_types_abstracts": 11883,
+ "n_bigram_types": 98658,
+ "bigram_once_pct": 73.7,
+ "unigram_once_pct": 38.5,
+ "leaf_count": 148,
+ "leaf_next": [
+  [
+   "images",
+   41
+  ],
+  [
+   "diseases",
+   14
+  ],
+  [
+   "disease",
+   11
+  ],
+  [
+   "area",
+   10
+  ],
+  [
+   "image",
+   5
+  ],
+  [
+   "blight",
+   5
+  ],
+  [
+   "spot",
+   5
+  ],
+  [
+   "and",
+   4
+  ]
+ ],
+ "leaf_next_types": 51,
+ "bigram_ragi_leaves": 0,
+ "bigram_brown_spots": 0,
+ "bigram_leaf_spot": 5,
+ "bigram_leaf_blast": 1,
+ "bigram_finger_millet": 113,
+ "count_ragi": 20,
+ "count_blast": 3,
+ "dtm_zero_pct": 98.91,
+ "dtm_avg_distinct": 129.6,
+ "runtime_seconds": 12,
+ "versions": {
+  "torch": "2.13.0",
+  "transformers": "5.16.1"
+ }
+}

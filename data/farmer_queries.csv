@@ -1,0 +1,705 @@
+query,label,template_id
+"namaskara, export demand for tomato from davanagere (2 acre)",market,market_08
+"please help, leaves pale green in potato, need neem cake? thanks",fertilizer,fertilizer_08
+"please help, FYM price and dose for arecanut in Chitradurga sir",fertilizer,fertilizer_07
+"namaskara, drip irrigation spacing for ragi in my village",irrigation,irrigation_02
+sir zinc sulphate price and dose for jowar in Chikkaballapur,fertilizer,fertilizer_07
+urgent: banana bele eshtu ivattu,market,market_07
+urgent: canal water release date Shivamogga for tomato,irrigation,irrigation_11
+sir weather advisory for ragi sowing in Davanagere (2 acre),weather,weather_11
+"namaskara, soil health card how to get in Haveri (2 acre)",scheme,scheme_05
+"leaves pale green in banana, need vermicompost? sir",fertilizer,fertilizer_08
+"hello, whitefly in tomato field near Mysuru, need help",pest,pest_05
+"hello, leaves pale green in onion, need boron?",fertilizer,fertilizer_08
+"hello, DAP price and dose for arecanut in Tumakuru",fertilizer,fertilizer_07
+"urgent: arecanut growth is slow, which nutrient is missing",fertilizer,fertilizer_04
+male yavaga baratte Chikkaballapur alli,weather,weather_02
+"please help, cotton gidakke huLa bandide, yava aushadhi hodibeku in my village",pest,pest_08
+"please help, top dressing for chilli at flowering",fertilizer,fertilizer_09
+how often to irrigate maize in summer,irrigation,irrigation_00
+"namaskara, my onion crop has rhinoceros beetle, which insecticide is safe sir",pest,pest_04
+sir solar pump scheme eligibility,scheme,scheme_10
+"please help, brinjal bele eshtu ivattu (2 acre)",market,market_07
+today beans price in Chikkaballapur APMC,market,market_00
+how much water does jowar need per acre pls reply,irrigation,irrigation_06
+sir coconut ge DAP eshtu haakabeku acre ge,fertilizer,fertilizer_10
+"urgent: banana nalli rhinoceros beetle problem ide, enu madbeku?",pest,pest_02
+"please help, PM-KISAN hana yake bandilla (2 acre)",scheme,scheme_04
+urgent: brinjal ge yava gobbara kodbeku sir,fertilizer,fertilizer_01
+"please help, onion market price falling, store or sell? (2 acre)",market,market_04
+"please help, which fungicide for yellow mosaic on potato pls reply",disease,disease_06
+contract farming buyers for groundnut (2 acre),market,market_10
+"namaskara, fog and cold nights, will paddy flowering suffer sir",weather,weather_08
+"namaskara, soil health card how to get in Belagavi (2 acre)",scheme,scheme_05
+"sir leaves pale green in cotton, need urea?",fertilizer,fertilizer_08
+Kisan credit card loan for groundnut cultivation,scheme,scheme_03
+"ragi roga control hege, wilt ide",disease,disease_10
+sir PM-KISAN hana yake bandilla,scheme,scheme_04
+urgent: best organic method for white grub in beans in my village,pest,pest_07
+urgent: Fasal Bima Yojana last date for brinjal thanks,scheme,scheme_08
+how much water does redgram need per acre thanks,irrigation,irrigation_06
+"please help, yellowing and curling of tomato leaves, virus? thanks",disease,disease_05
+"urgent: potato leaves showing brown spots after rain, what should I spray? thanks",disease,disease_00
+monsoon onset date for Hassan this year pls reply,weather,weather_06
+"namaskara, subsidy for drip irrigation in Dharwad (2 acre)",scheme,scheme_02
+"hello, chilli ge yava gobbara kodbeku in my village",fertilizer,fertilizer_01
+"namaskara, cold storage near Tumakuru for tomato sir",market,market_09
+Kisan credit card loan for redgram cultivation (2 acre),scheme,scheme_03
+seed treatment to prevent sheath blight in banana,disease,disease_09
+seed treatment to prevent brown spots in chilli,disease,disease_09
+"namaskara, irrigation at flowering stage of jowar sir",irrigation,irrigation_07
+"namaskara, black patches on tomato fruits, rotting in my village",disease,disease_08
+"sir jowar growth is slow, which nutrient is missing in my village",fertilizer,fertilizer_04
+sir is this a good time to sow sugarcane given weather,weather,weather_04
+will it rain in Haveri this week?,weather,weather_00
+"please help, leaves pale green in redgram, need gypsum? thanks",fertilizer,fertilizer_08
+crop insurance claim for beans damaged by rain thanks,scheme,scheme_01
+sir minimum support price for tomato this season sir,market,market_03
+Fasal Bima Yojana last date for tomato thanks,scheme,scheme_08
+"namaskara, how much boron for one acre of maize thanks",fertilizer,fertilizer_00
+urgent: maize ge eshtu dina ge ondu sala neeru kodbeku,irrigation,irrigation_01
+"aphids in redgram field near Mysuru, need help",pest,pest_05
+is this a good time to sow redgram given weather (2 acre),weather,weather_04
+"my groundnut crop has white grub, which insecticide is safe thanks",pest,pest_04
+"please help, cold storage near Chikkaballapur for chilli",market,market_09
+urgent: bele vime claim hege madodu (2 acre),scheme,scheme_11
+"hello, irrigation at flowering stage of ragi",irrigation,irrigation_07
+"please help, worms inside groundnut stems, plants drying (2 acre)",pest,pest_06
+"sir beans nalli red spider mite problem ide, enu madbeku?",pest,pest_02
+"paddy growth is slow, which nutrient is missing sir",fertilizer,fertilizer_04
+irrigation at flowering stage of chilli,irrigation,irrigation_07
+sir government scheme for groundnut growers (2 acre),scheme,scheme_07
+irrigation at flowering stage of arecanut,irrigation,irrigation_07
+"worms inside banana stems, plants drying sir",pest,pest_06
+"hello, water stress symptoms in mango",irrigation,irrigation_04
+"sir jowar growth is slow, which nutrient is missing thanks",fertilizer,fertilizer_04
+how to apply for PM-KISAN installment,scheme,scheme_00
+"please help, which fungicide for rust on sugarcane pls reply",disease,disease_06
+sir cotton ge yava gobbara kodbeku thanks,fertilizer,fertilizer_01
+"namaskara, when to apply FYM to potato in my village",fertilizer,fertilizer_03
+"mango roga control hege, sheath blight ide sir",disease,disease_10
+"please help, seed treatment to prevent late blight in onion sir",disease,disease_09
+water stress symptoms in ragi pls reply,irrigation,irrigation_04
+sir onion ge yava gobbara kodbeku,fertilizer,fertilizer_01
+"sir chilli ele mele powdery mildew bandide, enu madodu thanks",disease,disease_03
+"namaskara, seed treatment to prevent fruit rot in beans (2 acre)",disease,disease_09
+drip irrigation spacing for maize pls reply,irrigation,irrigation_02
+"urgent: cotton roga control hege, fruit rot ide",disease,disease_10
+"please help, weather advisory for banana sowing in Ballari (2 acre)",weather,weather_11
+sir subsidy for drip irrigation in Chitradurga (2 acre),scheme,scheme_02
+"wilt in potato, remedy please sir",disease,disease_01
+"water logging in redgram field after rain, what to do sir",irrigation,irrigation_08
+monsoon onset date for Tumakuru this year,weather,weather_06
+"hello, jowar ge 19:19:19 eshtu haakabeku acre ge pls reply",fertilizer,fertilizer_10
+how to apply for PM-KISAN installment in my village,scheme,scheme_00
+"namaskara, export demand for sugarcane from Kolar",market,market_08
+sir export demand for arecanut from Mandya sir,market,market_08
+"hello, can I mix neem cake with pesticide for sugarcane",fertilizer,fertilizer_05
+"temperature very high in Mysuru, effect on ragi? pls reply",weather,weather_05
+"please help, white powder on potato leaves what to do thanks",disease,disease_11
+urgent: Fasal Bima Yojana last date for chilli in my village,scheme,scheme_08
+"hello, mango plants wilting and dying in patches",disease,disease_04
+"namaskara, where to sell sugarcane for better price pls reply",market,market_02
+"hello, best organic method for rhinoceros beetle in redgram",pest,pest_07
+potato rate eshtu ide Hassan market alli,market,market_01
+"my coconut crop has rhinoceros beetle, which insecticide is safe",pest,pest_04
+today onion price in Kolar APMC in my village,market,market_00
+"tomato ele mele leaf spot bandide, enu madodu",disease,disease_03
+"worms inside cotton stems, plants drying (2 acre)",pest,pest_06
+"hello, jowar ge eshtu dina ge ondu sala neeru kodbeku",irrigation,irrigation_01
+"please help, water logging in groundnut field after rain, what to do thanks",irrigation,irrigation_08
+monsoon onset date for Belagavi this year,weather,weather_06
+"worms inside cotton stems, plants drying",pest,pest_06
+"hello, which fungicide for leaf spot on beans sir",disease,disease_06
+"coconut ele mele powdery mildew bandide, enu madodu sir",disease,disease_03
+"leaves pale green in mango, need zinc sulphate?",fertilizer,fertilizer_08
+urgent: male yavaga baratte Tumakuru alli sir,weather,weather_02
+sir how many days gap between two sprays for thrips pls reply,pest,pest_09
+"hello, brinjal plants wilting and dying in patches",disease,disease_04
+"hello, leaf miner increasing after rain in brinjal, what dose? in my village",pest,pest_11
+urgent: seed treatment to prevent wilt in paddy in my village,disease,disease_09
+monsoon onset date for chitradurga this year thanks,weather,weather_06
+"hello, will it rain in Belagavi this week?",weather,weather_00
+urgent: will it rain in Chitradurga this week? sir,weather,weather_00
+"namaskara, coconut bele eshtu ivattu",market,market_07
+weather advisory for maize sowing in Shivamogga sir,weather,weather_11
+sir beans bele eshtu ivattu sir,market,market_07
+urgent: potato bele eshtu ivattu,market,market_07
+sir bele vime claim hege madodu,scheme,scheme_11
+"please help, fertigation through drip for mango in my village",irrigation,irrigation_10
+"please help, thrips attack on my groundnut, what to spray? thanks",pest,pest_00
+"namaskara, whitefly increasing after rain in banana, what dose? in my village",pest,pest_11
+"please help, chilli ge eshtu dina ge ondu sala neeru kodbeku in my village",irrigation,irrigation_01
+"hello, will it rain in Shivamogga this week?",weather,weather_00
+sir farm pond subsidy application pls reply,scheme,scheme_06
+sir zinc sulphate price and dose for jowar in Raichur in my village,fertilizer,fertilizer_07
+mango rate eshtu ide Dharwad market alli,market,market_01
+"namaskara, ragi leaves showing powdery mildew after rain, what should I spray? pls reply",disease,disease_00
+"cyclone warning, protect beans how pls reply",weather,weather_07
+"groundnut ele mele rust bandide, enu madodu pls reply",disease,disease_03
+"please help, best organic method for white grub in onion pls reply",pest,pest_07
+"coconut gidakke huLa bandide, yava aushadhi hodibeku",pest,pest_08
+"please help, sprinkler or drip better for paddy in Tumakuru (2 acre)",irrigation,irrigation_05
+subsidy on tractor for small farmers in Chikkaballapur thanks,scheme,scheme_09
+can I mix vermicompost with pesticide for redgram in my village,fertilizer,fertilizer_05
+"namaskara, cold storage near Shivamogga for chilli",market,market_09
+"urgent: leaves pale green in chilli, need gypsum? in my village",fertilizer,fertilizer_08
+"please help, which fungicide for leaf spot on groundnut (2 acre)",disease,disease_06
+"namaskara, minimum support price for jowar this season",market,market_03
+"sir dry spell continuing in haveri, what to do for maize pls reply",weather,weather_09
+irrigation at flowering stage of onion thanks,irrigation,irrigation_07
+"hello, drip irrigation spacing for sugarcane thanks",irrigation,irrigation_02
+"namaskara, beans market price falling, store or sell?",market,market_04
+how much urea for one acre of cotton (2 acre),fertilizer,fertilizer_00
+maize rate eshtu ide Chitradurga market alli,market,market_01
+"hello, how much urea for one acre of arecanut in my village",fertilizer,fertilizer_00
+"sir thrips in mango field near Ballari, need help (2 acre)",pest,pest_05
+"please help, FYM price and dose for maize in Chikkaballapur",fertilizer,fertilizer_07
+urgent: rust spreading fast in cotton near Chitradurga in my village,disease,disease_07
+"hello, best mandi near shivamogga for cotton in my village",market,market_06
+"urgent: my redgram crop has stem borer, which insecticide is safe pls reply",pest,pest_04
+canal water release date Ballari for sugarcane in my village,irrigation,irrigation_11
+ragi plants wilting and dying in patches,disease,disease_04
+"please help, monsoon onset date for Mysuru this year",weather,weather_06
+"sir heavy rain expected, should I harvest onion now? thanks",weather,weather_03
+subsidy on tractor for small farmers in Chikkaballapur in my village,scheme,scheme_09
+"please help, which fungicide for yellow mosaic on beans thanks",disease,disease_06
+"namaskara, where to sell ragi for better price",market,market_02
+"please help, hailstorm alert for Raichur? in my village",weather,weather_10
+urgent: bele vime claim hege madodu sir,scheme,scheme_11
+contract farming buyers for coconut,market,market_10
+"namaskara, brown spots in groundnut, remedy please in my village",disease,disease_01
+"aphids increasing after rain in beans, what dose? in my village",pest,pest_11
+"namaskara, rain forecast for mandya next 5 days",weather,weather_01
+"paddy market price falling, store or sell? sir",market,market_04
+sir how much water does potato need per acre,irrigation,irrigation_06
+cold storage near Ballari for potato,market,market_09
+soil health card how to get in Chikkaballapur pls reply,scheme,scheme_05
+sir water stress symptoms in banana,irrigation,irrigation_04
+urgent: leaf spot spreading fast in mango near Raichur sir,disease,disease_07
+"please help, subsidy for drip irrigation in Ballari (2 acre)",scheme,scheme_02
+price trend of brinjal last month in Chikkaballapur sir,market,market_11
+"ragi gidakke huLa bandide, yava aushadhi hodibeku (2 acre)",pest,pest_08
+how much 19:19:19 for one acre of brinjal,fertilizer,fertilizer_00
+solar pump scheme eligibility (2 acre),scheme,scheme_10
+urgent: jowar ge yava gobbara kodbeku,fertilizer,fertilizer_01
+"hello, mulching to save water in paddy",irrigation,irrigation_09
+rain forecast for dharwad next 5 days pls reply,weather,weather_01
+"namaskara, best mandi near Chitradurga for sugarcane in my village",market,market_06
+"hello, is this a good time to sow jowar given weather thanks",weather,weather_04
+"dry spell continuing in Mysuru, what to do for tomato",weather,weather_09
+"namaskara, how much vermicompost for one acre of cotton",fertilizer,fertilizer_00
+sheath blight spreading fast in paddy near Shivamogga pls reply,disease,disease_07
+"namaskara, subsidy for drip irrigation in Dharwad pls reply",scheme,scheme_02
+sir pheromone trap for leaf miner in cotton where to get thanks,pest,pest_10
+contract farming buyers for coconut,market,market_10
+urgent: best mandi near Dharwad for coconut in my village,market,market_06
+"hello, water logging in mango field after rain, what to do sir",irrigation,irrigation_08
+best mandi near Mandya for onion thanks,market,market_06
+"please help, monsoon onset date for Ballari this year sir",weather,weather_06
+"hello, sugarcane ge eshtu dina ge ondu sala neeru kodbeku pls reply",irrigation,irrigation_01
+"yellow mosaic in coconut, remedy please (2 acre)",disease,disease_01
+"hello, when to apply neem cake to cotton pls reply",fertilizer,fertilizer_03
+"leaves pale green in banana, need boron?",fertilizer,fertilizer_08
+"urgent: cyclone warning, protect arecanut how in my village",weather,weather_07
+"hello, rain forecast for Ballari next 5 days in my village",weather,weather_01
+"hello, vermicompost price and dose for paddy in Belagavi",fertilizer,fertilizer_07
+groundnut ge yava gobbara kodbeku,fertilizer,fertilizer_01
+sir minimum support price for banana this season (2 acre),market,market_03
+"hello, how many days gap between two sprays for termites",pest,pest_09
+bele vime claim hege madodu pls reply,scheme,scheme_11
+"hello, price trend of banana last month in Raichur pls reply",market,market_11
+"namaskara, farm pond subsidy application",scheme,scheme_06
+"please help, how many days gap between two sprays for white grub (2 acre)",pest,pest_09
+"hello, PM-KISAN hana yake bandilla",scheme,scheme_04
+urgent: Fasal Bima Yojana last date for chilli,scheme,scheme_08
+"sir yellowing and curling of maize leaves, virus? in my village",disease,disease_05
+"please help, worms inside banana stems, plants drying",pest,pest_06
+"aphids increasing after rain in chilli, what dose? (2 acre)",pest,pest_11
+"insects eating onion leaves, small holes everywhere",pest,pest_03
+"hello, temperature very high in Davanagere, effect on ragi? sir",weather,weather_05
+redgram ge gypsum eshtu haakabeku acre ge thanks,fertilizer,fertilizer_10
+"heavy rain expected, should I harvest chilli now? pls reply",weather,weather_03
+seed treatment to prevent wilt in coconut (2 acre),disease,disease_09
+"namaskara, whitefly attack on my maize, what to spray? sir",pest,pest_00
+sugarcane ge eshtu dina ge ondu sala neeru kodbeku (2 acre),irrigation,irrigation_01
+water stress symptoms in jowar,irrigation,irrigation_04
+urgent: today redgram price in chitradurga apmc,market,market_00
+potato plants wilting and dying in patches in my village,disease,disease_04
+fertigation through drip for cotton,irrigation,irrigation_10
+when to apply gypsum to onion pls reply,fertilizer,fertilizer_03
+"urgent: ragi gidakke huLa bandide, yava aushadhi hodibeku thanks",pest,pest_08
+"namaskara, PM-KISAN hana yake bandilla",scheme,scheme_04
+"redgram leaves showing leaf spot after rain, what should I spray? (2 acre)",disease,disease_00
+sugarcane bele eshtu ivattu,market,market_07
+canal water release date Davanagere for maize,irrigation,irrigation_11
+"sugarcane nalli red spider mite problem ide, enu madbeku? (2 acre)",pest,pest_02
+sir bele vime claim hege madodu thanks,scheme,scheme_11
+"namaskara, fall armyworm in onion field near Ballari, need help in my village",pest,pest_05
+"namaskara, leaf spot in groundnut, remedy please sir",disease,disease_01
+"beans growth is slow, which nutrient is missing thanks",fertilizer,fertilizer_04
+sir seed treatment to prevent sheath blight in brinjal in my village,disease,disease_09
+"urgent: temperature very high in Tumakuru, effect on jowar?",weather,weather_05
+cold storage near Belagavi for redgram in my village,market,market_09
+"namaskara, organic manure recommendation for coconut",fertilizer,fertilizer_11
+"sugarcane ele mele rust bandide, enu madodu in my village",disease,disease_03
+"please help, sugarcane bele eshtu ivattu sir",market,market_07
+"hello, is this a good time to sow groundnut given weather sir",weather,weather_04
+"please help, farm pond subsidy application",scheme,scheme_06
+"urgent: heavy rain expected, should I harvest onion now? sir",weather,weather_03
+"namaskara, thrips increasing after rain in potato, what dose? in my village",pest,pest_11
+"white grub attack on my jowar, what to spray?",pest,pest_00
+"urgent: yellowing and curling of tomato leaves, virus?",disease,disease_05
+weather advisory for coconut sowing in Mandya in my village,weather,weather_11
+sir solar pump scheme eligibility in my village,scheme,scheme_10
+"namaskara, how many days gap between two sprays for leaf miner (2 acre)",pest,pest_09
+"namaskara, contract farming buyers for cotton pls reply",market,market_10
+urgent: e-NAM registration for selling maize sir,market,market_05
+"my chilli leaves have rust, is it fungus?",disease,disease_02
+sir subsidy on tractor for small farmers in Chitradurga,scheme,scheme_09
+"namaskara, water logging in banana field after rain, what to do (2 acre)",irrigation,irrigation_08
+sir best mandi near Raichur for chilli,market,market_06
+beans ge eshtu dina ge ondu sala neeru kodbeku (2 acre),irrigation,irrigation_01
+urgent: seed treatment to prevent wilt in onion,disease,disease_09
+"hello, gypsum price and dose for jowar in Chitradurga thanks",fertilizer,fertilizer_07
+canal water release date Davanagere for mango (2 acre),irrigation,irrigation_11
+"please help, jowar nalli leaf miner problem ide, enu madbeku? in my village",pest,pest_02
+sir wilt spreading fast in coconut near Dharwad sir,disease,disease_07
+urgent: subsidy on tractor for small farmers in Davanagere sir,scheme,scheme_09
+"urgent: jowar roga control hege, sheath blight ide",disease,disease_10
+"hello, fertilizer schedule for brinjal",fertilizer,fertilizer_02
+"water logging in maize field after rain, what to do",irrigation,irrigation_08
+"sir groundnut growth is slow, which nutrient is missing",fertilizer,fertilizer_04
+"please help, my ragi crop has termites, which insecticide is safe pls reply",pest,pest_04
+urgent: contract farming buyers for beans,market,market_10
+"hello, ragi nalli pink bollworm problem ide, enu madbeku? pls reply",pest,pest_02
+seed treatment to prevent fruit rot in groundnut in my village,disease,disease_09
+"chilli roga control hege, late blight ide",disease,disease_10
+"cyclone warning, protect coconut how",weather,weather_07
+sir fertilizer schedule for cotton in my village,fertilizer,fertilizer_02
+"sir mango growth is slow, which nutrient is missing thanks",fertilizer,fertilizer_04
+"hello, best mandi near kolar for maize thanks",market,market_06
+best mandi near chikkaballapur for potato,market,market_06
+"sir my maize crop has stem borer, which insecticide is safe (2 acre)",pest,pest_04
+"hello, canal water release date Hassan for coconut",irrigation,irrigation_11
+urgent: chilli rate eshtu ide Shivamogga market alli (2 acre),market,market_01
+"hello, borewell water is salty, can I use for arecanut",irrigation,irrigation_03
+"please help, onion nalli aphids problem ide, enu madbeku? thanks",pest,pest_02
+"sir my cotton crop has aphids, which insecticide is safe",pest,pest_04
+"namaskara, drip irrigation spacing for banana pls reply",irrigation,irrigation_02
+"namaskara, when to apply DAP to cotton thanks",fertilizer,fertilizer_03
+monsoon onset date for Kolar this year,weather,weather_06
+"namaskara, contract farming buyers for chilli pls reply",market,market_10
+pheromone trap for red spider mite in banana where to get thanks,pest,pest_10
+price trend of mango last month in Davanagere sir,market,market_11
+"namaskara, stem borer increasing after rain in onion, what dose? sir",pest,pest_11
+"worms inside potato stems, plants drying in my village",pest,pest_06
+"maize gidakke hula bandide, yava aushadhi hodibeku thanks",pest,pest_08
+"hello, paddy leaves showing yellow mosaic after rain, what should i spray? in my village",disease,disease_00
+"hello, how to control fruit borer in beans",pest,pest_01
+urgent: how often to irrigate jowar in summer (2 acre),irrigation,irrigation_00
+"namaskara, mulching to save water in jowar",irrigation,irrigation_09
+"hello, today coconut price in haveri apmc",market,market_00
+"namaskara, weather advisory for ragi sowing in Hassan",weather,weather_11
+"namaskara, my redgram crop has pink bollworm, which insecticide is safe thanks",pest,pest_04
+male yavaga baratte Belagavi alli pls reply,weather,weather_02
+best mandi near Shivamogga for chilli (2 acre),market,market_06
+"please help, today ragi price in Davanagere APMC sir",market,market_00
+"hello, fruit rot in onion, remedy please pls reply",disease,disease_01
+sir mulching to save water in banana thanks,irrigation,irrigation_09
+"dry spell continuing in Chitradurga, what to do for tomato pls reply",weather,weather_09
+urgent: male yavaga baratte belagavi alli,weather,weather_02
+urgent: will it rain in Chikkaballapur this week? (2 acre),weather,weather_00
+"my jowar leaves have downy mildew, is it fungus? pls reply",disease,disease_02
+"maize market price falling, store or sell? thanks",market,market_04
+organic manure recommendation for tomato,fertilizer,fertilizer_11
+urgent: soil health card how to get in shivamogga (2 acre),scheme,scheme_05
+"please help, subsidy on tractor for small farmers in Davanagere thanks",scheme,scheme_09
+"namaskara, will it rain in Haveri this week? sir",weather,weather_00
+"please help, minimum support price for paddy this season thanks",market,market_03
+minimum support price for potato this season,market,market_03
+"my beans crop has red spider mite, which insecticide is safe thanks",pest,pest_04
+"hello, cotton leaves showing powdery mildew after rain, what should I spray? thanks",disease,disease_00
+"namaskara, when to apply FYM to jowar",fertilizer,fertilizer_03
+"hello, minimum support price for maize this season",market,market_03
+"hello, subsidy on tractor for small farmers in kolar",scheme,scheme_09
+"please help, soil test says low nitrogen, dose for jowar? (2 acre)",fertilizer,fertilizer_06
+"please help, seed treatment to prevent blast in chilli",disease,disease_09
+sir will it rain in belagavi this week? in my village,weather,weather_00
+"sir yellow mosaic in jowar, remedy please (2 acre)",disease,disease_01
+minimum support price for sugarcane this season pls reply,market,market_03
+"hello, subsidy on tractor for small farmers in Chikkaballapur in my village",scheme,scheme_09
+sir tomato ge FYM eshtu haakabeku acre ge,fertilizer,fertilizer_10
+monsoon onset date for Ballari this year (2 acre),weather,weather_06
+urgent: how to apply for PM-KISAN installment,scheme,scheme_00
+organic manure recommendation for brinjal thanks,fertilizer,fertilizer_11
+sir bele vime claim hege madodu,scheme,scheme_11
+seed treatment to prevent leaf curl in arecanut,disease,disease_09
+"urgent: temperature very high in Tumakuru, effect on chilli?",weather,weather_05
+"black patches on arecanut fruits, rotting sir",disease,disease_08
+sir top dressing for brinjal at flowering (2 acre),fertilizer,fertilizer_09
+"please help, white powder on cotton leaves what to do",disease,disease_11
+"sir potato roga control hege, wilt ide (2 acre)",disease,disease_10
+"namaskara, government scheme for paddy growers pls reply",scheme,scheme_07
+Fasal Bima Yojana last date for brinjal,scheme,scheme_08
+"namaskara, mulching to save water in mango",irrigation,irrigation_09
+sir paddy ge potash eshtu haakabeku acre ge,fertilizer,fertilizer_10
+"namaskara, maize bele eshtu ivattu pls reply",market,market_07
+"black patches on jowar fruits, rotting (2 acre)",disease,disease_08
+urgent: seed treatment to prevent downy mildew in beans,disease,disease_09
+"please help, contract farming buyers for mango",market,market_10
+urgent: gypsum price and dose for coconut in Hassan (2 acre),fertilizer,fertilizer_07
+"insects eating maize leaves, small holes everywhere pls reply",pest,pest_03
+where to sell potato for better price pls reply,market,market_02
+"urgent: redgram nalli white grub problem ide, enu madbeku? (2 acre)",pest,pest_02
+sir pheromone trap for rhinoceros beetle in tomato where to get,pest,pest_10
+"please help, dry spell continuing in shivamogga, what to do for paddy (2 acre)",weather,weather_09
+urgent: how often to irrigate jowar in summer,irrigation,irrigation_00
+"namaskara, termites in mango field near Kolar, need help",pest,pest_05
+how often to irrigate tomato in summer in my village,irrigation,irrigation_00
+"namaskara, borewell water is salty, can I use for groundnut",irrigation,irrigation_03
+sir mulching to save water in chilli thanks,irrigation,irrigation_09
+"please help, water logging in mango field after rain, what to do thanks",irrigation,irrigation_08
+"please help, is this a good time to sow paddy given weather",weather,weather_04
+"urgent: leaves pale green in coconut, need DAP? sir",fertilizer,fertilizer_08
+"please help, groundnut leaves showing bud rot after rain, what should I spray?",disease,disease_00
+urgent: PM-KISAN hana yake bandilla (2 acre),scheme,scheme_04
+sir fertigation through drip for banana,irrigation,irrigation_10
+price trend of sugarcane last month in Chikkaballapur sir,market,market_11
+"hello, worms inside groundnut stems, plants drying",pest,pest_06
+"please help, irrigation at flowering stage of arecanut in my village",irrigation,irrigation_07
+pheromone trap for fruit borer in redgram where to get in my village,pest,pest_10
+urgent: how often to irrigate potato in summer pls reply,irrigation,irrigation_00
+"hello, fasal bima yojana last date for redgram in my village",scheme,scheme_08
+"namaskara, best organic method for fruit borer in potato in my village",pest,pest_07
+"namaskara, soil test says low nitrogen, dose for ragi? in my village",fertilizer,fertilizer_06
+best mandi near Mandya for ragi sir,market,market_06
+"please help, minimum support price for cotton this season in my village",market,market_03
+urgent: cold storage near ballari for potato,market,market_09
+"leaves pale green in banana, need boron?",fertilizer,fertilizer_08
+"please help, minimum support price for ragi this season",market,market_03
+"please help, bele vime claim hege madodu",scheme,scheme_11
+urgent: pheromone trap for rhinoceros beetle in arecanut where to get thanks,pest,pest_10
+price trend of onion last month in Chikkaballapur thanks,market,market_11
+crop insurance claim for maize damaged by rain,scheme,scheme_01
+"urgent: cyclone warning, protect arecanut how sir",weather,weather_07
+will it rain in Davanagere this week? pls reply,weather,weather_00
+"sir banana nalli white grub problem ide, enu madbeku? pls reply",pest,pest_02
+"sir cyclone warning, protect potato how pls reply",weather,weather_07
+"please help, drip irrigation spacing for redgram pls reply",irrigation,irrigation_02
+soil health card how to get in Davanagere,scheme,scheme_05
+sir Kisan credit card loan for maize cultivation sir,scheme,scheme_03
+"temperature very high in Shivamogga, effect on maize?",weather,weather_05
+Kisan credit card loan for chilli cultivation,scheme,scheme_03
+Fasal Bima Yojana last date for sugarcane sir,scheme,scheme_08
+"namaskara, beans ge eshtu dina ge ondu sala neeru kodbeku sir",irrigation,irrigation_01
+how much potash for one acre of tomato sir,fertilizer,fertilizer_00
+"hello, soil test says low nitrogen, dose for maize? in my village",fertilizer,fertilizer_06
+"hello, paddy rate eshtu ide Mysuru market alli",market,market_01
+will it rain in Tumakuru this week?,weather,weather_00
+"black patches on chilli fruits, rotting",disease,disease_08
+"namaskara, onion plants wilting and dying in patches",disease,disease_04
+"please help, e-NAM registration for selling coconut",market,market_05
+drip irrigation spacing for sugarcane,irrigation,irrigation_02
+"urgent: leaves pale green in arecanut, need neem cake? sir",fertilizer,fertilizer_08
+best organic method for aphids in mango in my village,pest,pest_07
+government scheme for mango growers thanks,scheme,scheme_07
+"hello, yellowing and curling of redgram leaves, virus? pls reply",disease,disease_05
+"hello, Fasal Bima Yojana last date for potato pls reply",scheme,scheme_08
+"hello, which fungicide for brown spots on coconut pls reply",disease,disease_06
+crop insurance claim for chilli damaged by rain,scheme,scheme_01
+sir monsoon onset date for Shivamogga this year thanks,weather,weather_06
+sir subsidy for drip irrigation in Davanagere pls reply,scheme,scheme_02
+"please help, maize rate eshtu ide Raichur market alli pls reply",market,market_01
+urgent: potash price and dose for paddy in Kolar sir,fertilizer,fertilizer_07
+"namaskara, brinjal roga control hege, blast ide sir",disease,disease_10
+urgent: how often to irrigate coconut in summer,irrigation,irrigation_00
+how often to irrigate mango in summer in my village,irrigation,irrigation_00
+"urgent: heavy rain expected, should I harvest mango now?",weather,weather_03
+fertilizer schedule for mango in my village,fertilizer,fertilizer_02
+price trend of beans last month in Raichur,market,market_11
+bele vime claim hege madodu sir,scheme,scheme_11
+where to sell sugarcane for better price sir,market,market_02
+cold storage near Ballari for banana,market,market_09
+sir how often to irrigate banana in summer,irrigation,irrigation_00
+"namaskara, organic manure recommendation for brinjal sir",fertilizer,fertilizer_11
+"namaskara, pheromone trap for fruit borer in groundnut where to get pls reply",pest,pest_10
+"hello, how much water does arecanut need per acre",irrigation,irrigation_06
+"sir worms inside groundnut stems, plants drying (2 acre)",pest,pest_06
+how often to irrigate sugarcane in summer,irrigation,irrigation_00
+mulching to save water in maize in my village,irrigation,irrigation_09
+"namaskara, black patches on beans fruits, rotting (2 acre)",disease,disease_08
+rain forecast for Chikkaballapur next 5 days thanks,weather,weather_01
+"namaskara, soil health card how to get in Chikkaballapur",scheme,scheme_05
+"namaskara, rhinoceros beetle increasing after rain in potato, what dose?",pest,pest_11
+"namaskara, contract farming buyers for brinjal sir",market,market_10
+how much gypsum for one acre of jowar (2 acre),fertilizer,fertilizer_00
+"hello, soil test says low nitrogen, dose for chilli?",fertilizer,fertilizer_06
+"hello, subsidy on tractor for small farmers in Hassan thanks",scheme,scheme_09
+"namaskara, canal water release date raichur for paddy",irrigation,irrigation_11
+"hello, irrigation at flowering stage of mango",irrigation,irrigation_07
+how to control stem borer in coconut,pest,pest_01
+subsidy on tractor for small farmers in Chikkaballapur sir,scheme,scheme_09
+can I mix gypsum with pesticide for jowar (2 acre),fertilizer,fertilizer_05
+fertilizer schedule for groundnut in my village,fertilizer,fertilizer_02
+"urgent: bud rot in groundnut, remedy please pls reply",disease,disease_01
+subsidy for drip irrigation in hassan (2 acre),scheme,scheme_02
+"please help, price trend of cotton last month in Belagavi sir",market,market_11
+"namaskara, fertigation through drip for redgram in my village",irrigation,irrigation_10
+"please help, male yavaga baratte Davanagere alli",weather,weather_02
+sir e-NAM registration for selling coconut (2 acre),market,market_05
+best organic method for white grub in redgram,pest,pest_07
+"hello, farm pond subsidy application in my village",scheme,scheme_06
+"hello, brinjal leaves showing sheath blight after rain, what should I spray? pls reply",disease,disease_00
+sir irrigation at flowering stage of potato (2 acre),irrigation,irrigation_07
+minimum support price for potato this season,market,market_03
+"sir redgram market price falling, store or sell?",market,market_04
+"hello, insects eating ragi leaves, small holes everywhere",pest,pest_03
+"please help, solar pump scheme eligibility sir",scheme,scheme_10
+"hello, bele vime claim hege madodu in my village",scheme,scheme_11
+fertilizer schedule for beans (2 acre),fertilizer,fertilizer_02
+"namaskara, potato market price falling, store or sell? (2 acre)",market,market_04
+"hello, fog and cold nights, will cotton flowering suffer pls reply",weather,weather_08
+will it rain in Belagavi this week? (2 acre),weather,weather_00
+"hello, heavy rain expected, should I harvest beans now? in my village",weather,weather_03
+"urgent: heavy rain expected, should I harvest mango now? (2 acre)",weather,weather_03
+"my mango leaves have sheath blight, is it fungus? thanks",disease,disease_02
+urgent: DAP price and dose for potato in Kolar in my village,fertilizer,fertilizer_07
+"namaskara, groundnut gidakke hula bandide, yava aushadhi hodibeku",pest,pest_08
+"please help, soil test says low nitrogen, dose for beans? in my village",fertilizer,fertilizer_06
+"please help, is this a good time to sow maize given weather",weather,weather_04
+"please help, cold storage near chikkaballapur for arecanut",market,market_09
+cold storage near Haveri for coconut sir,market,market_09
+sprinkler or drip better for beans in Belagavi,irrigation,irrigation_05
+urgent: canal water release date Hassan for jowar pls reply,irrigation,irrigation_11
+sir soil health card how to get in Mysuru,scheme,scheme_05
+urgent: how much water does beans need per acre thanks,irrigation,irrigation_06
+"hello, dry spell continuing in Hassan, what to do for tomato sir",weather,weather_09
+urgent: monsoon onset date for Tumakuru this year in my village,weather,weather_06
+contract farming buyers for paddy,market,market_10
+"my paddy crop has red spider mite, which insecticide is safe",pest,pest_04
+"soil test says low nitrogen, dose for onion? sir",fertilizer,fertilizer_06
+cold storage near Raichur for sugarcane,market,market_09
+"namaskara, canal water release date Ballari for paddy in my village",irrigation,irrigation_11
+urgent: weather advisory for maize sowing in Shivamogga,weather,weather_11
+"sir temperature very high in Mysuru, effect on chilli? pls reply",weather,weather_05
+"hello, onion roga control hege, bud rot ide",disease,disease_10
+minimum support price for coconut this season,market,market_03
+"sir cotton ele mele fruit rot bandide, enu madodu",disease,disease_03
+canal water release date Ballari for potato thanks,irrigation,irrigation_11
+which fungicide for late blight on groundnut (2 acre),disease,disease_06
+"please help, government scheme for tomato growers sir",scheme,scheme_07
+mango ge urea eshtu haakabeku acre ge in my village,fertilizer,fertilizer_10
+sir solar pump scheme eligibility (2 acre),scheme,scheme_10
+"hello, fog and cold nights, will mango flowering suffer pls reply",weather,weather_08
+"hello, best mandi near Hassan for cotton in my village",market,market_06
+subsidy on tractor for small farmers in Raichur thanks,scheme,scheme_09
+weather advisory for potato sowing in Kolar,weather,weather_11
+sir best mandi near Ballari for mango sir,market,market_06
+"heavy rain expected, should I harvest mango now?",weather,weather_03
+weather advisory for groundnut sowing in davanagere in my village,weather,weather_11
+how to control stem borer in mango,pest,pest_01
+"please help, how much urea for one acre of mango",fertilizer,fertilizer_00
+"please help, when to apply urea to chilli sir",fertilizer,fertilizer_03
+"brinjal gidakke huLa bandide, yava aushadhi hodibeku",pest,pest_08
+"my onion crop has stem borer, which insecticide is safe",pest,pest_04
+"hello, late blight in paddy, remedy please",disease,disease_01
+"worms inside sugarcane stems, plants drying pls reply",pest,pest_06
+water stress symptoms in maize in my village,irrigation,irrigation_04
+"please help, rain forecast for Kolar next 5 days",weather,weather_01
+urgent: farm pond subsidy application,scheme,scheme_06
+"hello, organic manure recommendation for redgram pls reply",fertilizer,fertilizer_11
+best organic method for leaf miner in beans pls reply,pest,pest_07
+"namaskara, banana leaves showing leaf curl after rain, what should I spray? (2 acre)",disease,disease_00
+"sir insects eating banana leaves, small holes everywhere sir",pest,pest_03
+farm pond subsidy application,scheme,scheme_06
+"hello, irrigation at flowering stage of redgram",irrigation,irrigation_07
+farm pond subsidy application,scheme,scheme_06
+"fruit borer increasing after rain in jowar, what dose?",pest,pest_11
+"bud rot in beans, remedy please in my village",disease,disease_01
+"soil test says low nitrogen, dose for cotton? pls reply",fertilizer,fertilizer_06
+"soil test says low nitrogen, dose for paddy? pls reply",fertilizer,fertilizer_06
+"namaskara, yellowing and curling of coconut leaves, virus?",disease,disease_05
+tomato ge yava gobbara kodbeku thanks,fertilizer,fertilizer_01
+"namaskara, soil health card how to get in Haveri",scheme,scheme_05
+sir irrigation at flowering stage of mango thanks,irrigation,irrigation_07
+when to apply urea to cotton in my village,fertilizer,fertilizer_03
+"yellowing and curling of tomato leaves, virus? in my village",disease,disease_05
+solar pump scheme eligibility,scheme,scheme_10
+"mealybug in tomato field near Kolar, need help pls reply",pest,pest_05
+urgent: white powder on mango leaves what to do sir,disease,disease_11
+beans ge gypsum eshtu haakabeku acre ge,fertilizer,fertilizer_10
+"please help, which fungicide for downy mildew on banana (2 acre)",disease,disease_06
+"hello, sprinkler or drip better for potato in Belagavi",irrigation,irrigation_05
+sir organic manure recommendation for groundnut pls reply,fertilizer,fertilizer_11
+fertigation through drip for ragi pls reply,irrigation,irrigation_10
+"beans market price falling, store or sell?",market,market_04
+sir rain forecast for Mysuru next 5 days in my village,weather,weather_01
+urgent: organic manure recommendation for chilli (2 acre),fertilizer,fertilizer_11
+potato ge FYM eshtu haakabeku acre ge,fertilizer,fertilizer_10
+sir downy mildew spreading fast in jowar near Mandya,disease,disease_07
+urgent: how much FYM for one acre of groundnut (2 acre),fertilizer,fertilizer_00
+"namaskara, rain forecast for Davanagere next 5 days sir",weather,weather_01
+"brown spots on ragi leaves after rain, what should I spray?",disease,amb_0
+subsidy on tractor for small farmers in Ballari thanks,scheme,scheme_09
+"hello, leaf miner attack on my groundnut, what to spray? thanks",pest,pest_00
+urgent: hailstorm alert for Shivamogga? pls reply,weather,weather_10
+"namaskara, how often to irrigate groundnut in summer (2 acre)",irrigation,irrigation_00
+"hello, beans ele mele rust bandide, enu madodu",disease,disease_03
+sir best organic method for termites in cotton,pest,pest_07
+arecanut bele eshtu ivattu,market,market_07
+water stress symptoms in arecanut in my village,irrigation,irrigation_04
+sir irrigation at flowering stage of jowar thanks,irrigation,irrigation_07
+"sir fruit borer attack on my sugarcane, what to spray? pls reply",pest,pest_00
+"please help, weather advisory for arecanut sowing in Belagavi pls reply",weather,weather_11
+"please help, mealybug in tomato field near Tumakuru, need help pls reply",pest,pest_05
+"namaskara, leaf spot spreading fast in jowar near Mandya thanks",disease,disease_07
+sir crop insurance claim for redgram damaged by rain in my village,scheme,scheme_01
+male yavaga baratte Mandya alli thanks,weather,weather_02
+where to sell groundnut for better price (2 acre),market,market_02
+"namaskara, how to control thrips in coconut",pest,pest_01
+"hello, organic manure recommendation for sugarcane",fertilizer,fertilizer_11
+"onion roga control hege, late blight ide",disease,disease_10
+crop insurance claim for redgram damaged by rain pls reply,scheme,scheme_01
+"ragi ele mele fruit rot bandide, enu madodu",disease,disease_03
+"namaskara, bud rot in onion, remedy please in my village",disease,disease_01
+"please help, cyclone warning, protect tomato how (2 acre)",weather,weather_07
+monsoon onset date for Belagavi this year pls reply,weather,weather_06
+soil health card how to get in Belagavi sir,scheme,scheme_05
+drip irrigation spacing for arecanut in my village,irrigation,irrigation_02
+"namaskara, male yavaga baratte ballari alli",weather,weather_02
+"my potato leaves have blast, is it fungus? pls reply",disease,disease_02
+"please help, banana roga control hege, wilt ide sir",disease,disease_10
+sir solar pump scheme eligibility thanks,scheme,scheme_10
+"namaskara, export demand for jowar from Mandya thanks",market,market_08
+"worms inside cotton stems, plants drying",pest,pest_06
+how much water does ragi need per acre,irrigation,irrigation_06
+contract farming buyers for redgram (2 acre),market,market_10
+"sir insects eating arecanut leaves, small holes everywhere",pest,pest_03
+sir sprinkler or drip better for cotton in Davanagere,irrigation,irrigation_05
+"redgram gidakke huLa bandide, yava aushadhi hodibeku",pest,pest_08
+"namaskara, cyclone warning, protect ragi how thanks",weather,weather_07
+"hello, white powder on mango leaves what to do",disease,disease_11
+sprinkler or drip better for brinjal in Haveri,irrigation,irrigation_05
+"namaskara, how often to irrigate chilli in summer sir",irrigation,irrigation_00
+"leaves yellow, is it nitrogen or virus?",fertilizer,amb_2
+can I mix boron with pesticide for chilli,fertilizer,fertilizer_05
+weather advisory for maize sowing in Tumakuru (2 acre),weather,weather_11
+"hello, where to sell chilli for better price",market,market_02
+"urgent: cyclone warning, protect cotton how thanks",weather,weather_07
+"coconut growth is slow, which nutrient is missing (2 acre)",fertilizer,fertilizer_04
+"hello, sprinkler or drip better for maize in Ballari sir",irrigation,irrigation_05
+"my coconut crop has fall armyworm, which insecticide is safe pls reply",pest,pest_04
+canal water release date Raichur for coconut thanks,irrigation,irrigation_11
+"soil test says low nitrogen, dose for onion? pls reply",fertilizer,fertilizer_06
+best organic method for leaf miner in beans,pest,pest_07
+urgent: is this a good time to sow coconut given weather,weather,weather_04
+fertigation through drip for banana,irrigation,irrigation_10
+"hello, which fungicide for sheath blight on tomato",disease,disease_06
+"please help, my brinjal leaves have fruit rot, is it fungus?",disease,disease_02
+hailstorm alert for Chikkaballapur?,weather,weather_10
+"hello, soil health card how to get in Belagavi",scheme,scheme_05
+white powder on groundnut leaves what to do,disease,disease_11
+subsidy on tractor for small farmers in Raichur pls reply,scheme,scheme_09
+"sir dry spell continuing in chikkaballapur, what to do for potato",weather,weather_09
+"please help, male yavaga baratte Davanagere alli pls reply",weather,weather_02
+"please help, insects eating paddy leaves, small holes everywhere",pest,pest_03
+sir when to apply zinc sulphate to tomato (2 acre),fertilizer,fertilizer_03
+"yellowing and curling of chilli leaves, virus?",disease,disease_05
+"sir my mango crop has mealybug, which insecticide is safe in my village",pest,pest_04
+how often to irrigate mango in summer,irrigation,irrigation_00
+"cyclone warning, protect jowar how in my village",weather,weather_07
+sir solar pump scheme eligibility (2 acre),scheme,scheme_10
+"hello, coconut growth is slow, which nutrient is missing (2 acre)",fertilizer,fertilizer_04
+how to control fall armyworm in jowar pls reply,pest,pest_01
+"hello, Kisan credit card loan for beans cultivation in my village",scheme,scheme_03
+"hello, solar pump scheme eligibility (2 acre)",scheme,scheme_10
+"urgent: dry spell continuing in Shivamogga, what to do for potato",weather,weather_09
+sir how to apply for PM-KISAN installment thanks,scheme,scheme_00
+"please help, temperature very high in Tumakuru, effect on paddy? (2 acre)",weather,weather_05
+subsidy on tractor for small farmers in Mysuru in my village,scheme,scheme_09
+"hello, insects eating arecanut leaves, small holes everywhere",pest,pest_03
+sir mulching to save water in onion thanks,irrigation,irrigation_09
+"hello, contract farming buyers for ragi (2 acre)",market,market_10
+"hello, heavy rain expected, should I harvest jowar now?",weather,weather_03
+how to apply for PM-KISAN installment pls reply,scheme,scheme_00
+minimum support price for chilli this season,market,market_03
+wilt spreading fast in groundnut near Hassan,disease,disease_07
+groundnut bele eshtu ivattu (2 acre),market,market_07
+"please help, cotton ele mele root rot bandide, enu madodu",disease,disease_03
+"namaskara, how many days gap between two sprays for leaf miner",pest,pest_09
+"hello, price trend of paddy last month in Davanagere in my village",market,market_11
+where to sell beans for better price,market,market_02
+"please help, rain forecast for Mysuru next 5 days (2 acre)",weather,weather_01
+"temperature very high in Dharwad, effect on chilli? (2 acre)",weather,weather_05
+"namaskara, sprinkler or drip better for redgram in Mysuru (2 acre)",irrigation,irrigation_05
+"yellowing and curling of paddy leaves, virus? sir",disease,disease_05
+"urgent: insects eating mango leaves, small holes everywhere pls reply",pest,pest_03
+"please help, canal water release date Kolar for tomato thanks",irrigation,irrigation_11
+"please help, Kisan credit card loan for banana cultivation",scheme,scheme_03
+beans bele eshtu ivattu,market,market_07
+sir monsoon onset date for Kolar this year,weather,weather_06
+urgent: how much water does groundnut need per acre (2 acre),irrigation,irrigation_06
+"hello, my brinjal leaves have brown spots, is it fungus? pls reply",disease,disease_02
+"red spider mite increasing after rain in maize, what dose? thanks",pest,pest_11
+"please help, male yavaga baratte Dharwad alli (2 acre)",weather,weather_02
+urgent: Kisan credit card loan for groundnut cultivation pls reply,scheme,scheme_03
+"hello, kisan credit card loan for groundnut cultivation",scheme,scheme_03
+"hello, temperature very high in Haveri, effect on ragi? thanks",weather,weather_05
+sir is this a good time to sow potato given weather in my village,weather,weather_04
+how many days gap between two sprays for mealybug,pest,pest_09
+"urgent: arecanut growth is slow, which nutrient is missing sir",fertilizer,fertilizer_04
+"please help, leaves pale green in groundnut, need neem cake? pls reply",fertilizer,fertilizer_08
+"please help, soil test says low nitrogen, dose for groundnut? pls reply",fertilizer,fertilizer_06
+"namaskara, worms inside onion stems, plants drying (2 acre)",pest,pest_06
+"please help, redgram growth is slow, which nutrient is missing thanks",fertilizer,fertilizer_04
+"please help, fertigation through drip for mango",irrigation,irrigation_10
+farm pond subsidy application,scheme,scheme_06
+urgent: hailstorm alert for Ballari?,weather,weather_10
+"urgent: heavy rain expected, should I harvest mango now? in my village",weather,weather_03
+"sir aphids increasing after rain in tomato, what dose? thanks",pest,pest_11
+"insects increased after heavy rain, forecast more rain?",pest,amb_3
+paddy rate eshtu ide Raichur market alli,market,market_01
+irrigation at flowering stage of banana,irrigation,irrigation_07
+"please help, can I mix potash with pesticide for onion (2 acre)",fertilizer,fertilizer_05
+"please help, paddy leaves showing blast after rain, what should I spray? sir",disease,disease_00
+"water logging in mango field after rain, what to do (2 acre)",irrigation,irrigation_08
+"hello, cold storage near Kolar for tomato thanks",market,market_09
+"sir termites increasing after rain in potato, what dose?",pest,pest_11
+"beans ele mele late blight bandide, enu madodu",disease,disease_03
+pheromone trap for white grub in jowar where to get,pest,pest_10
+"cotton leaves showing yellow mosaic after rain, what should i spray? sir",disease,disease_00
+"namaskara, leaves pale green in jowar, need 19:19:19? pls reply",fertilizer,fertilizer_08
+"soil test says low nitrogen, dose for cotton? thanks",fertilizer,fertilizer_06
+drip irrigation spacing for banana,irrigation,irrigation_02
+"my chilli leaves have fruit rot, is it fungus? sir",disease,disease_02
+sir subsidy on tractor for small farmers in Kolar thanks,scheme,scheme_09
+sir how to apply for PM-KISAN installment (2 acre),scheme,scheme_00
+"water logging in jowar field after rain, what to do in my village",irrigation,irrigation_08
+bele vime claim hege madodu,scheme,scheme_11
+"namaskara, subsidy for drip irrigation in Haveri thanks",scheme,scheme_02
+"namaskara, soil health card how to get in Chikkaballapur in my village",scheme,scheme_05
+"water logging in redgram field after rain, what to do sir",irrigation,irrigation_08
+"please help, my coconut leaves have sheath blight, is it fungus?",disease,disease_02
+male yavaga baratte Chikkaballapur alli,weather,weather_02
+how often to irrigate cotton in summer pls reply,irrigation,irrigation_00
+crop insurance claim for groundnut damaged by rain pls reply,scheme,scheme_01
+"namaskara, subsidy for drip irrigation in Belagavi in my village",scheme,scheme_02
+"please help, fertilizer schedule for potato (2 acre)",fertilizer,fertilizer_02
+"sir temperature very high in Shivamogga, effect on jowar? sir",weather,weather_05
+"sir borewell water is salty, can I use for cotton (2 acre)",irrigation,irrigation_03
+"hello, mango market price falling, store or sell?",market,market_04
+19:19:19 price and dose for sugarcane in Dharwad,fertilizer,fertilizer_07
+irrigation at flowering stage of sugarcane,irrigation,irrigation_07
+"hello, groundnut bele eshtu ivattu sir",market,market_07
+"rhinoceros beetle attack on my jowar, what to spray?",pest,pest_00
+"hello, Kisan credit card loan for paddy cultivation",scheme,scheme_03
+"please help, borewell water is salty, can I use for mango in my village",irrigation,irrigation_03
+Fasal Bima Yojana last date for banana,scheme,scheme_08
+"hello, black patches on banana fruits, rotting",disease,disease_08
+"sir termites increasing after rain in ragi, what dose?",pest,pest_11
+"please help, groundnut ge eshtu dina ge ondu sala neeru kodbeku",irrigation,irrigation_01
+"rain damaged my paddy, insurance and spray both needed",scheme,amb_1
+sir banana ge yava gobbara kodbeku pls reply,fertilizer,fertilizer_01
+urgent: farm pond subsidy application pls reply,scheme,scheme_06
+"namaskara, e-NAM registration for selling arecanut pls reply",market,market_05
